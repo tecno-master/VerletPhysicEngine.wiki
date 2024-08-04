@@ -18,7 +18,7 @@ public void paintComponent(Graphics g) {
 }
 ```
 **Step 3: Loop all Spheres**  
-Here we use the invokeSpheres method in order
+Here we use the invokeSpheres method in order to loop through every Sphere. Then we use a very basic way to render the Sphere.
 ```java
 @Override
 public void paintComponent(Graphics g) {
