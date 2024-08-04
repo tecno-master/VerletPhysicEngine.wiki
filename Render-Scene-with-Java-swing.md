@@ -1,4 +1,4 @@
-In order to display your Scene you need to Render it. In this example we will be using swing but the same principle is applicable for other graphic tools.
+In order to display your Scene you need to render it. In this example we will be using swing but the same principle is applicable for other graphic tools.
 
 **Step 1: Create a custom panel**  
 In the constructor we will pass a Scene object. Remember a Scene stores all Physic Objects and Constraints.
