@@ -58,3 +58,22 @@ This code sets a centered grid with the width of 1920 and the height of 1080. It
 ```java
 solver.setGrid(new VerletGrid(1920,1080, 25));
 ```
+
+**Full code:**
+```java
+// Runs when your program starts
+public void start() {
+  Solver solver = Verlet.createSolver(scene);
+
+  solver.setGravity(0, 1000);
+  solver.setSubSteps(8);
+  solver.setMultiThreading(8);
+  solver.setGrid(new VerletGrid(1920,1080, 25));
+}
+
+// Runs 60 times a second
+public void tick() {
+  solver.step(0.02f);
+  panel.repaint();
+}
+```
